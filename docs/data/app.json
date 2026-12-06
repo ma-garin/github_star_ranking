@@ -1,307 +1,5 @@
 {
  "daily_ranks": {
-  "2026-11-21": [
-   {
-    "basis": "snapshot",
-    "delta": 1782,
-    "full_name": "mdiri-ai/SoduWork",
-    "language": "JavaScript",
-    "rank": 1,
-    "stars": 6033,
-    "summary_ja": "チームとそのエージェントのための AI ネイティブ エンジン。マルチハーネス、マルチエージェント、セルフホスト。",
-    "url": "https://github.com/mdiri-ai/SoduWork"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 1759,
-    "full_name": "elementalsouls/Claude-BugHunter",
-    "language": "Python",
-    "rank": 2,
-    "stars": 14413,
-    "summary_ja": "バグハンティングおよび外部レッドチーム作業用のClaude Code スキル バンドル - 82 のスキル、15 のスラッシュ コマンド、24 のコア脆弱性クラスにわたって厳選された 681 の開示レポート パターン、およびエンタープライズ ID + インフラストラクチャ攻撃マトリックス。",
-    "url": "https://github.com/elementalsouls/Claude-BugHunter"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 1675,
-    "full_name": "BaaRai/ARTEX",
-    "language": "Go",
-    "rank": 3,
-    "stars": 13839,
-    "summary_ja": "ARTEX - AI 自律侵入テスト システム (英語翻訳、上流: Autumn-27/ARTEX、AGPL-3.0)",
-    "url": "https://github.com/BaaRai/ARTEX"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 1462,
-    "full_name": "morluto/rea",
-    "language": "TypeScript",
-    "rank": 4,
-    "stars": 471602,
-    "summary_ja": "アプリの動作からネイティブ バイナリに至るまで、エージェントを使用してあらゆるものをリバース エンジニアリングします。",
-    "url": "https://github.com/morluto/rea"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 1453,
-    "full_name": "pingdotgg/t3code",
-    "language": "TypeScript",
-    "rank": 5,
-    "stars": 67983,
-    "summary_ja": "あらゆるコンピューターや携帯電話からClaude Code、Codexなどを制御する最良の方法",
-    "url": "https://github.com/pingdotgg/t3code"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 1412,
-    "full_name": "erkamyaman/rust-anything",
-    "language": "Rust",
-    "rank": 6,
-    "stars": 6719,
-    "summary_ja": "アプリ全体を Rust で一度に 1 つずつ書き直し、すべてのステップで元の記録された動作と照合してチェックします。 CLI、HTTP サーバー、および TypeScript、Python、C、Go、Ruby、Java のライブラリ。",
-    "url": "https://github.com/erkamyaman/rust-anything"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 1221,
-    "full_name": "Tencent/LoopForge",
-    "language": "Go",
-    "rank": 7,
-    "stars": 5297,
-    "summary_ja": "コーディング エージェント配信のための自己ホスト型ワークフロー。スクリプトと人間の承認ゲートを使用して、CodeBuddy、Codex、Claude Code を調整します。コーディングアシスタントのためのローカルワークフローが含まれます。",
-    "url": "https://github.com/Tencent/LoopForge"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 1201,
-    "full_name": "simplexai-labs/linger",
-    "language": "TypeScript",
-    "rank": 8,
-    "stars": 2949,
-    "summary_ja": "Linger は、PC 上で完全に動作するオープンソースのパーソナル エージェントです。  私たちは、効率的なモデルとハーネスの共同設計を通じて強力なローカル AI を日常のコンピューターに導入し、誰もが独自の AI を実行できるようにすることで、AI に対するビッグテックの支配を打破することを目指しています。",
-    "url": "https://github.com/simplexai-labs/linger"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 1135,
-    "full_name": "stablyai/orca",
-    "language": "TypeScript",
-    "rank": 9,
-    "stars": 131120,
-    "summary_ja": "Orca は、エージェント群 (Grok Bot、Claude Code など) と連携するための場所です。独自のサブスクリプションでコーディング エージェントを実行します。デスクトップ、モバイル、リモート ランタイムで利用可能です。",
-    "url": "https://github.com/stablyai/orca"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 1121,
-    "full_name": "xerj-org/xerj",
-    "language": "Rust",
-    "rank": 10,
-    "stars": 19096,
-    "summary_ja": "AI 検索エンジンとボットおよびエージェント用の MCP サーバー。 1 つの Rust バイナリ インデックスは、BM25 フルテキスト、ベクターおよびハイブリッド検索、grep を使用しないコード検索、エージェント メモリ、RAG 用にコード、ドキュメント、ログ、JSONL/CSV、PDF にインデックスを付けます。 Elasticsearch 互換 API。 Corpus Hub は、数百もの参照記憶コーパスを提供します。",
-    "url": "https://github.com/xerj-org/xerj"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 1086,
-    "full_name": "Ebony-Vinyl/dsh-our-free-model",
-    "language": "JavaScript",
-    "rank": 11,
-    "stars": 82176,
-    "summary_ja": "このプラグインを dsh にインストールするだけで、ログイン、登録、API キーの入力なしで、DeepSeek V4.1 Flash や Kim K3 などの最先端モデルを完全に無料かつ無制限に使用できます。このプラグインを dsh にインストールするだけです。ログイン、サインアップ、API キーは必要ありません。DeepSeek V4.1 Flash や Kim K3 など、フロンティア モデルがすぐそこにあります。完全に無料で、使用量の上限はありません。",
-    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 1043,
-    "full_name": "debpalash/VoiceStudio",
-    "language": "Python",
-    "rank": 12,
-    "stars": 115469,
-    "summary_ja": "VoiceStudio は、オープンソースで完全にローカルな ElevenLabsの代替製品であり、646 言語で音声クローン、音声デザイン、ビデオ ダビング、ディクテーション、文字起こし、オーディオブックの作成を行うことができます。",
-    "url": "https://github.com/debpalash/VoiceStudio"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 1026,
-    "full_name": "firecrawl/firecrawl",
-    "language": "TypeScript",
-    "rank": 13,
-    "stars": 205355,
-    "summary_ja": "エージェントをより賢くするためのナレッジ インフラストラクチャ。 1 つの API を通じて 550 以上のデータ プロバイダーを検索、収集します。",
-    "url": "https://github.com/firecrawl/firecrawl"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 1002,
-    "full_name": "nexu-io/openmotion",
-    "language": "TypeScript",
-    "rank": 14,
-    "stars": 14037,
-    "summary_ja": "オープンソースの Claude Motion と CapCut の代替品。ブランド キットを使用して、リファレンス ビデオを編集可能なモーション グラフィックスに変換します。 YouTube、YouTube ショート、Instagram リール、TikTok 用に MP4 をエクスポートします。 300 以上の Motion.md ガイドと、Claude Code、Codex、DSH、WorkBuddy を含む 22 のエージェントのサポートを備えたフルスタックのエージェント ビデオ スタジオ。",
-    "url": "https://github.com/nexu-io/openmotion"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 976,
-    "full_name": "storytold/craft-anything",
-    "language": "Rust",
-    "rank": 15,
-    "stars": 39571,
-    "summary_ja": "あらゆるソフトウェアの仕組みを理解し、自分で作り直すためのツール",
-    "url": "https://github.com/storytold/craft-anything"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 937,
-    "full_name": "XiaoYouChR/Ghost-Downloader-3",
-    "language": "Python",
-    "rank": 16,
-    "stars": 13783,
-    "summary_ja": "必要な唯一のダウンローダー。ダウンローダーの達人。",
-    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 925,
-    "full_name": "boykopovar/AnyPS5",
-    "language": "C++",
-    "rank": 17,
-    "stars": 58859,
-    "summary_ja": "PS5 実行可能ファイルを Linux および Windows に自動移植するためのツール",
-    "url": "https://github.com/boykopovar/AnyPS5"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 898,
-    "full_name": "zhouxiaoka/autoclip",
-    "language": "Python",
-    "rank": 18,
-    "stars": 12249,
-    "summary_ja": "AutoClip｜1 つのリンク、1 回のクリックでクリップを生成します。ポッドキャスト、インタビュー、コースなどの長いビデオを自動的に短いビデオにカットし、字幕、カバー、出版コピーを生成するオープンソースの AI ビデオ編集デスクトップ ツールで、Douyin、Xiaohongshu、TikTok、Reels、YouTube ショートに適しています。オープンソースの AI ビデオ クリッピングとコンテンツの再利用。",
-    "url": "https://github.com/zhouxiaoka/autoclip"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 883,
-    "full_name": "mjmirza/app-store-compliance",
-    "language": "Shell",
-    "rank": 19,
-    "stars": 2797,
-    "summary_ja": "App Store や Google Play でよくある拒否を避けてください。オープン プレイブックと、117 の文書化された拒否パターンと修正、プライバシー マニフェストとデータ セーフティ チェック、95 の追跡された期限 (EU AI 法、DSA、COPPA、年齢法)、および AI コーディング エージェントのスキルを備えた提出前ガード。",
-    "url": "https://github.com/mjmirza/app-store-compliance"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 816,
-    "full_name": "HKUDS/CLI-Anything",
-    "language": "Python",
-    "rank": 20,
-    "stars": 61447,
-    "summary_ja": "「CLI-Anything: すべてのソフトウェア エージェントをネイティブにする」 -- CLI-Hub: https://clianything.cc/",
-    "url": "https://github.com/HKUDS/CLI-Anything"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 816,
-    "full_name": "mattpocock/skills",
-    "language": "Shell",
-    "rank": 21,
-    "stars": 329019,
-    "summary_ja": "本物のエンジニアのためのスキル。私の .agents ディレクトリから直接。",
-    "url": "https://github.com/mattpocock/skills"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 779,
-    "full_name": "DietrichGebert/ponytail",
-    "language": "JavaScript",
-    "rank": 22,
-    "stars": 195676,
-    "summary_ja": "AI エージェントに、その部屋で最も怠惰な上級開発者のように考えさせます。最良のコードは、一度も書いたことのないコードです。",
-    "url": "https://github.com/DietrichGebert/ponytail"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 778,
-    "full_name": "ccch1mneyyy/dsh-Go",
-    "language": "Dart",
-    "rank": 23,
-    "stars": 29054,
-    "summary_ja": "dsh-go — DeepSeek ハーネスはポケットに収まります。携帯電話上でネイティブに動作し、コンピュータをリモートで制御することもできます。",
-    "url": "https://github.com/ccch1mneyyy/dsh-Go"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 755,
-    "full_name": "jingyaogong/minimind",
-    "language": "Python",
-    "rank": 24,
-    "stars": 67725,
-    "summary_ja": "🧠 64M の大きなモデルを 2 時間でゼロからトレーニングします。独自の 6,400 万 LLM を 2 時間でゼロからトレーニングします。",
-    "url": "https://github.com/jingyaogong/minimind"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 744,
-    "full_name": "obra/superpowers",
-    "language": "Shell",
-    "rank": 25,
-    "stars": 322895,
-    "summary_ja": "効果的なエージェント スキル フレームワークとソフトウェア開発方法論。",
-    "url": "https://github.com/obra/superpowers"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 655,
-    "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
-    "language": "C++",
-    "rank": 26,
-    "stars": 5351,
-    "summary_ja": "Windows 10/11 タスクバーにワイヤレス マウス、ヘッドセット、キーボード、コントローラーのバッテリー レベルを表示します。軽量のトレイ アプリ。ベンダー ソフトウェアは必要ありません。 Logitech、Razer、SteelSeries、Corsair、HyperX、Glorious、PS4/PS5 DualSense、Xbox、Bluetooth デバイスをサポートします。",
-    "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 631,
-    "full_name": "cathrynlavery/diagram-design",
-    "language": "HTML",
-    "rank": 27,
-    "stars": 69326,
-    "summary_ja": "Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder、Pi の編集図デザイン。 45種類の図表。自己完結型の HTML + SVG。影はありません。マーメイドスロップはありません。",
-    "url": "https://github.com/cathrynlavery/diagram-design"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 630,
-    "full_name": "mvanhorn/last30days-skill",
-    "language": "Python",
-    "rank": 28,
-    "stars": 71488,
-    "summary_ja": "Reddit、X、YouTube、HN、Polymarket、Web にわたるあらゆるトピックを調査し、根拠のある要約を合成する AI エージェント スキル",
-    "url": "https://github.com/mvanhorn/last30days-skill"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 624,
-    "full_name": "toeverything/AFFiNE",
-    "language": "TypeScript",
-    "rank": 29,
-    "stars": 75846,
-    "summary_ja": "Notion と Miro 以外にも存在する可能性があります。 AFFiNE ([ə‘フェイン] と発音) は、計画、分類、作成をすべて統合する次世代のナレッジ ベースです。プライバシー第一、オープンソース、カスタマイズ可能ですぐに使用できます。",
-    "url": "https://github.com/toeverything/AFFiNE"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 579,
-    "full_name": "heydamir/unslop",
-    "language": "JavaScript",
-    "rank": 30,
-    "stars": 19288,
-    "summary_ja": "バイブコード化された AI 風の UI をデザインされたインターフェイスに変える Claude スキル",
-    "url": "https://github.com/heydamir/unslop"
-   }
-  ],
   "2026-11-22": [
    {
     "basis": "snapshot",
@@ -4227,10 +3925,311 @@
     "summary_ja": "コーディング エージェントの設計ボキャブラリー。より洗練され、より大胆に舵を取り、批評と監査でレビューし、出荷前に AI のスロップを把握します。",
     "url": "https://github.com/pbakaus/impeccable"
    }
+  ],
+  "2026-12-06": [
+   {
+    "basis": "snapshot",
+    "delta": 2042,
+    "full_name": "wrong-nebula/forma",
+    "language": "Rust",
+    "rank": 1,
+    "stars": 9943,
+    "summary_ja": "AI エージェント用に構築されたヘッドレス Blender の 1.2 MB の純粋な Rust の書き直し — 3D B-rep モデリング エンジン、CLI、MCP サーバー",
+    "url": "https://github.com/wrong-nebula/forma"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 1940,
+    "full_name": "xerj-org/xerj",
+    "language": "Rust",
+    "rank": 2,
+    "stars": 24722,
+    "summary_ja": "AI 検索エンジンとボットおよびエージェント用の MCP サーバー。 1 つの Rust バイナリ インデックスは、BM25 フルテキスト、ベクターおよびハイブリッド検索、grep を使用しないコード検索、エージェント メモリ、RAG 用にコード、ドキュメント、ログ、JSONL/CSV、PDF にインデックスを付けます。 Elasticsearch 互換 API。 Corpus Hub は、数百もの参照記憶コーパスを提供します。",
+    "url": "https://github.com/xerj-org/xerj"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 1772,
+    "full_name": "stablyai/orca",
+    "language": "TypeScript",
+    "rank": 3,
+    "stars": 158417,
+    "summary_ja": "Orca は、エージェント群 (Grok Bot、Claude Code など) と連携するための場所です。独自のサブスクリプションでコーディング エージェントを実行します。デスクトップ、モバイル、リモート ランタイムで利用可能です。",
+    "url": "https://github.com/stablyai/orca"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 1352,
+    "full_name": "VoltAgent/awesome-design-md",
+    "language": "",
+    "rank": 4,
+    "stars": 134905,
+    "summary_ja": "人気ブランドのデザイン システムによる DESIGN.md ファイル分析のコレクション。 1 つをプロジェクトにドロップすると、コーディング エージェントが一致する UI を生成します。",
+    "url": "https://github.com/VoltAgent/awesome-design-md"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 1015,
+    "full_name": "thesysdev/openui",
+    "language": "TypeScript",
+    "rank": 5,
+    "stars": 18301,
+    "summary_ja": "生成 UI のオープン スタンダード",
+    "url": "https://github.com/thesysdev/openui"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 980,
+    "full_name": "Niko1221/Strata",
+    "language": "C++",
+    "rank": 6,
+    "stars": 52086,
+    "summary_ja": "Qwen3.8-Flash-Nextを一般向けPCで動かす推論エンジン。OpenAI/Anthropic互換APIをローカル提供",
+    "url": "https://github.com/Niko1221/Strata"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 930,
+    "full_name": "mattpocock/skills",
+    "language": "Shell",
+    "rank": 7,
+    "stars": 340558,
+    "summary_ja": "本物のエンジニアのためのスキル。私の .agents ディレクトリから直接。",
+    "url": "https://github.com/mattpocock/skills"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 903,
+    "full_name": "morluto/rea",
+    "language": "TypeScript",
+    "rank": 8,
+    "stars": 490582,
+    "summary_ja": "アプリの動作からネイティブ バイナリに至るまで、エージェントを使用してあらゆるものをリバース エンジニアリングします。",
+    "url": "https://github.com/morluto/rea"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 827,
+    "full_name": "microsoft/FreeHand",
+    "language": "Python",
+    "rank": 9,
+    "stars": 2579,
+    "summary_ja": "Freehand は、意思決定をモデルに任せるエージェント ハーネスです。つまり、約 200 語のプロンプト、1 つの bash ツール、モデル自体が編集するコンテキスト、およびコンテキスト、コスト、時間のメーターです。フロンティア モデルでは、Codex、Claude Code、Gemini CLI、OpenCode、Pi、DeepSeek Harness を上回り、実行したすべての設定で最低コストで最高のスコアを獲得しました。",
+    "url": "https://github.com/microsoft/FreeHand"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 819,
+    "full_name": "pingdotgg/t3code",
+    "language": "TypeScript",
+    "rank": 10,
+    "stars": 90371,
+    "summary_ja": "あらゆるコンピューターや携帯電話からClaude Code、Codexなどを制御する最良の方法",
+    "url": "https://github.com/pingdotgg/t3code"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 715,
+    "full_name": "ZiChuanLan/freebie-radar",
+    "language": "TypeScript",
+    "rank": 11,
+    "stars": 4299,
+    "summary_ja": "白人売春レーダーと情報リソースの集約: 定期的な収集のための 100 以上のソース + 偽の特典の AI 二次フィルタリング + 段階的かつ分離された獲得方法 + 宝くじ/トライアル/プロモーション + テレグラムの即時プッシュ",
+    "url": "https://github.com/ZiChuanLan/freebie-radar"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 683,
+    "full_name": "ccch1mneyyy/dsh-Go",
+    "language": "Dart",
+    "rank": 12,
+    "stars": 38962,
+    "summary_ja": "dsh-go — DeepSeek ハーネスはポケットに収まります。携帯電話上でネイティブに動作し、コンピュータをリモートで制御することもできます。",
+    "url": "https://github.com/ccch1mneyyy/dsh-Go"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 660,
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "language": "Python",
+    "rank": 13,
+    "stars": 159471,
+    "summary_ja": "複数のプラットフォームにわたってプロフェッショナルな UI/UX を構築するためのデザイン インテリジェンスを提供する AI スキル。",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 640,
+    "full_name": "janestreet/agent_skills",
+    "language": "",
+    "rank": 14,
+    "stars": 16734,
+    "summary_ja": "エージェントのスキル",
+    "url": "https://github.com/janestreet/agent_skills"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 605,
+    "full_name": "debpalash/VoiceStudio",
+    "language": "Python",
+    "rank": 15,
+    "stars": 123575,
+    "summary_ja": "VoiceStudio は、オープンソースで完全にローカルな ElevenLabsの代替製品であり、646 言語で音声クローン、音声デザイン、ビデオ ダビング、ディクテーション、文字起こし、オーディオブックの作成を行うことができます。",
+    "url": "https://github.com/debpalash/VoiceStudio"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 600,
+    "full_name": "Infisical/infisical",
+    "language": "TypeScript",
+    "rank": 16,
+    "stars": 32017,
+    "summary_ja": "Infisical は、シークレット、証明書、アクセス、AI エージェントを保護するためのオープンソース プラットフォームです。",
+    "url": "https://github.com/Infisical/infisical"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 591,
+    "full_name": "BaaRai/ARTEX",
+    "language": "Go",
+    "rank": 17,
+    "stars": 32911,
+    "summary_ja": "ARTEX - AI 自律侵入テスト システム (英語翻訳、上流: Autumn-27/ARTEX、AGPL-3.0)",
+    "url": "https://github.com/BaaRai/ARTEX"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 574,
+    "full_name": "Ebony-Vinyl/dsh-our-free-model",
+    "language": "JavaScript",
+    "rank": 18,
+    "stars": 94840,
+    "summary_ja": "このプラグインを dsh にインストールするだけで、ログイン、登録、API キーの入力なしで、DeepSeek V4.1 Flash や Kim K3 などの最先端モデルを完全に無料かつ無制限に使用できます。このプラグインを dsh にインストールするだけです。ログイン、サインアップ、API キーは必要ありません。DeepSeek V4.1 Flash や Kim K3 など、フロンティア モデルがすぐそこにあります。完全に無料で、使用量の上限はありません。",
+    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 542,
+    "full_name": "affaan-m/ECC",
+    "language": "JavaScript",
+    "rank": 19,
+    "stars": 317179,
+    "summary_ja": "エージェントハーネスパフォーマンス最適化システム。Claude Code、Codex、OpenCode、Cursorなどのスキル、本能、記憶力、セキュリティ、研究優先の開発。",
+    "url": "https://github.com/affaan-m/ECC"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 541,
+    "full_name": "mxhm11cr/WSM",
+    "language": "C++",
+    "rank": 20,
+    "stars": 3794,
+    "summary_ja": "バックグラウンド ランタイムと統合アプリ ウィンドウを使用して、Windows デスクトップ上で macOS アプリケーションを実行します。",
+    "url": "https://github.com/mxhm11cr/WSM"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 539,
+    "full_name": "DietrichGebert/ponytail",
+    "language": "JavaScript",
+    "rank": 21,
+    "stars": 205465,
+    "summary_ja": "AI エージェントに、その部屋で最も怠惰な上級開発者のように考えさせます。最良のコードは、一度も書いたことのないコードです。",
+    "url": "https://github.com/DietrichGebert/ponytail"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 538,
+    "full_name": "dmtrKovalenko/fframes",
+    "language": "Rust",
+    "rank": 22,
+    "stars": 5776,
+    "summary_ja": "実際に高速なプログラムによるビデオ レンダリング フレームワーク",
+    "url": "https://github.com/dmtrKovalenko/fframes"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 525,
+    "full_name": "tyr0nsur/Darner",
+    "language": "Rust",
+    "rank": 23,
+    "stars": 1805,
+    "summary_ja": "Darner: Windows PC 上の Xbox Series X|S ゲームのエミュレータ。ミラーは毎分同期されます。問題を報告し、公式リポジトリに PR を送信してください。",
+    "url": "https://github.com/tyr0nsur/Darner"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 497,
+    "full_name": "storytold/craft-anything",
+    "language": "Rust",
+    "rank": 24,
+    "stars": 49196,
+    "summary_ja": "あらゆるソフトウェアの仕組みを理解し、自分で作り直すためのツール",
+    "url": "https://github.com/storytold/craft-anything"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 495,
+    "full_name": "obra/superpowers",
+    "language": "Shell",
+    "rank": 25,
+    "stars": 333373,
+    "summary_ja": "効果的なエージェント スキル フレームワークとソフトウェア開発方法論。",
+    "url": "https://github.com/obra/superpowers"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 473,
+    "full_name": "pbakaus/impeccable",
+    "language": "Rust",
+    "rank": 26,
+    "stars": 122571,
+    "summary_ja": "コーディング エージェントの設計ボキャブラリー。より洗練され、より大胆に舵を取り、批評と監査でレビューし、出荷前に AI のスロップを把握します。",
+    "url": "https://github.com/pbakaus/impeccable"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 463,
+    "full_name": "ersinkoc/phonebox",
+    "language": "JavaScript",
+    "rank": 27,
+    "stars": 12501,
+    "summary_ja": "古い Android スマートフォンを、Windows、Linux、macOS 用のカスタマイズ可能なデスク パネルとタッチ コントロール デッキに変えます。システム統計、AI コーディング、メディア、オートメーション用の 124 個のウィジェットと 30 個のテンプレート (13 か国語対応)。 USB またはペアリングされた Wi-Fi。クラウドは必要ありません。",
+    "url": "https://github.com/ersinkoc/phonebox"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 460,
+    "full_name": "margbug01/MyDouyin",
+    "language": "Go",
+    "rank": 28,
+    "stars": 1963,
+    "summary_ja": "オープンソース ネイティブ Douyin デスクトップ クライアント & Honguo Short Drama PC 版 (macOS / Windows)｜Go + MyGo 非 Electron、無料の Android エミュレータ、重力場をサポート、ディスクに書き込むことなくネイティブ ハード復号化、ストリーミング復号化および弾幕コメントをサポート · ネイティブ Douyin & Honguo Short Drama デスクトップ クライアント",
+    "url": "https://github.com/margbug01/MyDouyin"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 440,
+    "full_name": "Lemxy/WinRust",
+    "language": "Rust",
+    "rank": 29,
+    "stars": 2640,
+    "summary_ja": "Rust での Windows シェルの置き換え: タスクバー、ファイル マネージャー、NTFS 検索、タスク マネージャー、ディスク クリーナー。インストーラーexeが1つ。",
+    "url": "https://github.com/Lemxy/WinRust"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 427,
+    "full_name": "andrewyng/openworker",
+    "language": "Python",
+    "rank": 30,
+    "stars": 20890,
+    "summary_ja": "説明文がありません",
+    "url": "https://github.com/andrewyng/openworker"
+   }
   ]
  },
  "dates": [
-  "2026-11-21",
   "2026-11-22",
   "2026-11-23",
   "2026-11-24",
@@ -4243,313 +4242,12 @@
   "2026-12-01",
   "2026-12-03",
   "2026-12-04",
-  "2026-12-05"
+  "2026-12-05",
+  "2026-12-06"
  ],
- "generated_at": "2026-12-05T12:10:01+09:00",
- "pool_size": 973,
+ "generated_at": "2026-12-06T11:49:03+09:00",
+ "pool_size": 1010,
  "ranks": {
-  "2026-11-21": [
-   {
-    "basis": "snapshot",
-    "delta": 13853,
-    "full_name": "morluto/rea",
-    "language": "TypeScript",
-    "rank": 1,
-    "stars": 471602,
-    "summary_ja": "アプリの動作からネイティブ バイナリに至るまで、エージェントを使用してあらゆるものをリバース エンジニアリングします。",
-    "url": "https://github.com/morluto/rea"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 9452,
-    "full_name": "libracoder/kiri",
-    "language": "Rust",
-    "rank": 2,
-    "stars": 11704,
-    "summary_ja": "無料の Ngrok 代替機能を備えた、macOS、Windows、Linux 用の小型で高速なコンテナ ランタイム",
-    "url": "https://github.com/libracoder/kiri"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 9298,
-    "full_name": "Ebony-Vinyl/dsh-our-free-model",
-    "language": "JavaScript",
-    "rank": 3,
-    "stars": 82176,
-    "summary_ja": "このプラグインを dsh にインストールするだけで、ログイン、登録、API キーの入力なしで、DeepSeek V4.1 Flash や Kim K3 などの最先端モデルを完全に無料かつ無制限に使用できます。このプラグインを dsh にインストールするだけです。ログイン、サインアップ、API キーは必要ありません。DeepSeek V4.1 Flash や Kim K3 など、フロンティア モデルがすぐそこにあります。完全に無料で、使用量の上限はありません。",
-    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 8355,
-    "full_name": "pingdotgg/t3code",
-    "language": "TypeScript",
-    "rank": 4,
-    "stars": 67983,
-    "summary_ja": "あらゆるコンピューターや携帯電話からClaude Code、Codexなどを制御する最良の方法",
-    "url": "https://github.com/pingdotgg/t3code"
-   },
-   {
-    "basis": "trending",
-    "delta": 8268,
-    "full_name": "elementalsouls/Claude-BugHunter",
-    "language": "Python",
-    "rank": 5,
-    "stars": 14413,
-    "summary_ja": "バグハンティングおよび外部レッドチーム作業用のClaude Code スキル バンドル - 82 のスキル、15 のスラッシュ コマンド、24 のコア脆弱性クラスにわたって厳選された 681 の開示レポート パターン、およびエンタープライズ ID + インフラストラクチャ攻撃マトリックス。",
-    "url": "https://github.com/elementalsouls/Claude-BugHunter"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 8116,
-    "full_name": "storytold/craft-anything",
-    "language": "Rust",
-    "rank": 6,
-    "stars": 39571,
-    "summary_ja": "あらゆるソフトウェアの仕組みを理解し、自分で作り直すためのツール",
-    "url": "https://github.com/storytold/craft-anything"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 7220,
-    "full_name": "ccch1mneyyy/dsh-Go",
-    "language": "Dart",
-    "rank": 7,
-    "stars": 29054,
-    "summary_ja": "dsh-go — DeepSeek ハーネスはポケットに収まります。携帯電話上でネイティブに動作し、コンピュータをリモートで制御することもできます。",
-    "url": "https://github.com/ccch1mneyyy/dsh-Go"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 7110,
-    "full_name": "dream-num/univer",
-    "language": "TypeScript",
-    "rank": 8,
-    "stars": 30960,
-    "summary_ja": "Univer Office SDK を使用して独自の AI オフィスを構築します。人々や AI エージェント向けに、編集、計算、コラボレーション、ファイル処理を製品に組み込みます。拡張可能なオープンソース コア上に構築されています。",
-    "url": "https://github.com/dream-num/univer"
-   },
-   {
-    "basis": "new",
-    "delta": 6719,
-    "full_name": "erkamyaman/rust-anything",
-    "language": "Rust",
-    "rank": 9,
-    "stars": 6719,
-    "summary_ja": "アプリ全体を Rust で一度に 1 つずつ書き直し、すべてのステップで元の記録された動作と照合してチェックします。 CLI、HTTP サーバー、および TypeScript、Python、C、Go、Ruby、Java のライブラリ。",
-    "url": "https://github.com/erkamyaman/rust-anything"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 6703,
-    "full_name": "stablyai/orca",
-    "language": "TypeScript",
-    "rank": 10,
-    "stars": 131120,
-    "summary_ja": "Orca は、エージェント群 (Grok Bot、Claude Code など) と連携するための場所です。独自のサブスクリプションでコーディング エージェントを実行します。デスクトップ、モバイル、リモート ランタイムで利用可能です。",
-    "url": "https://github.com/stablyai/orca"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 5641,
-    "full_name": "obra/superpowers",
-    "language": "Shell",
-    "rank": 11,
-    "stars": 322895,
-    "summary_ja": "効果的なエージェント スキル フレームワークとソフトウェア開発方法論。",
-    "url": "https://github.com/obra/superpowers"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 5471,
-    "full_name": "debpalash/VoiceStudio",
-    "language": "Python",
-    "rank": 12,
-    "stars": 115469,
-    "summary_ja": "VoiceStudio は、オープンソースで完全にローカルな ElevenLabsの代替製品であり、646 言語で音声クローン、音声デザイン、ビデオ ダビング、ディクテーション、文字起こし、オーディオブックの作成を行うことができます。",
-    "url": "https://github.com/debpalash/VoiceStudio"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 5412,
-    "full_name": "affaan-m/ECC",
-    "language": "JavaScript",
-    "rank": 13,
-    "stars": 307893,
-    "summary_ja": "エージェントハーネスパフォーマンス最適化システム。Claude Code、Codex、OpenCode、Cursorなどのスキル、本能、記憶力、セキュリティ、研究優先の開発。",
-    "url": "https://github.com/affaan-m/ECC"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 5400,
-    "full_name": "anefzaoui/misterdownloadmanager",
-    "language": "Rust",
-    "rank": 14,
-    "stars": 14338,
-    "summary_ja": "misterdownloadmanager: Windows、Mac、Linux 向けに純粋な Rust でゼロから書かれた、究極のオープンソース、クリーンルーム ダウンロード マネージャー",
-    "url": "https://github.com/anefzaoui/misterdownloadmanager"
-   },
-   {
-    "basis": "new",
-    "delta": 5351,
-    "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
-    "language": "C++",
-    "rank": 15,
-    "stars": 5351,
-    "summary_ja": "Windows 10/11 タスクバーにワイヤレス マウス、ヘッドセット、キーボード、コントローラーのバッテリー レベルを表示します。軽量のトレイ アプリ。ベンダー ソフトウェアは必要ありません。 Logitech、Razer、SteelSeries、Corsair、HyperX、Glorious、PS4/PS5 DualSense、Xbox、Bluetooth デバイスをサポートします。",
-    "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 5292,
-    "full_name": "DietrichGebert/ponytail",
-    "language": "JavaScript",
-    "rank": 16,
-    "stars": 195676,
-    "summary_ja": "AI エージェントに、その部屋で最も怠惰な上級開発者のように考えさせます。最良のコードは、一度も書いたことのないコードです。",
-    "url": "https://github.com/DietrichGebert/ponytail"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 5165,
-    "full_name": "mattpocock/skills",
-    "language": "Shell",
-    "rank": 17,
-    "stars": 329019,
-    "summary_ja": "本物のエンジニアのためのスキル。私の .agents ディレクトリから直接。",
-    "url": "https://github.com/mattpocock/skills"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 5126,
-    "full_name": "boykopovar/AnyPS5",
-    "language": "C++",
-    "rank": 18,
-    "stars": 58859,
-    "summary_ja": "PS5 実行可能ファイルを Linux および Windows に自動移植するためのツール",
-    "url": "https://github.com/boykopovar/AnyPS5"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 4654,
-    "full_name": "GoogleChrome/modern-web-guidance-src",
-    "language": "TypeScript",
-    "rank": 19,
-    "stars": 9552,
-    "summary_ja": "最新の Web ベスト プラクティスを使用してコーディング エージェントを最新の状態に保ちます",
-    "url": "https://github.com/GoogleChrome/modern-web-guidance-src"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 4626,
-    "full_name": "Tencent/LoopForge",
-    "language": "Go",
-    "rank": 20,
-    "stars": 5297,
-    "summary_ja": "コーディング エージェント配信のための自己ホスト型ワークフロー。スクリプトと人間の承認ゲートを使用して、CodeBuddy、Codex、Claude Code を調整します。コーディングアシスタントのためのローカルワークフローが含まれます。",
-    "url": "https://github.com/Tencent/LoopForge"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 4459,
-    "full_name": "pbakaus/impeccable",
-    "language": "Rust",
-    "rank": 21,
-    "stars": 114101,
-    "summary_ja": "コーディング エージェントの設計ボキャブラリー。より洗練され、より大胆に舵を取り、批評と監査でレビューし、出荷前に AI のスロップを把握します。",
-    "url": "https://github.com/pbakaus/impeccable"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 4383,
-    "full_name": "cloudflare/security-audit-skill",
-    "language": "JavaScript",
-    "rank": 22,
-    "stars": 76335,
-    "summary_ja": "独立して検証され、機械可読な結果を伴う多段階セキュリティ監査のためのコーディング エージェント スキル",
-    "url": "https://github.com/cloudflare/security-audit-skill"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 4306,
-    "full_name": "Leonxlnx/taste-skill",
-    "language": "JavaScript",
-    "rank": 23,
-    "stars": 119376,
-    "summary_ja": "コーディングエージェントにセンスを与えるエージェントスキル: アートディレクション、参照画像、一般的な AI ページの代わりのブラウザチェック",
-    "url": "https://github.com/Leonxlnx/taste-skill"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 4199,
-    "full_name": "deepseek-ai/deepseek-harness",
-    "language": "TypeScript",
-    "rank": 24,
-    "stars": 284728,
-    "summary_ja": "DeepSeek ハーネス: すべてはプラグインです。",
-    "url": "https://github.com/deepseek-ai/deepseek-harness"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 4184,
-    "full_name": "nexu-io/openmotion",
-    "language": "TypeScript",
-    "rank": 25,
-    "stars": 14037,
-    "summary_ja": "オープンソースの Claude Motion と CapCut の代替品。ブランド キットを使用して、リファレンス ビデオを編集可能なモーション グラフィックスに変換します。 YouTube、YouTube ショート、Instagram リール、TikTok 用に MP4 をエクスポートします。 300 以上の Motion.md ガイドと、Claude Code、Codex、DSH、WorkBuddy を含む 22 のエージェントのサポートを備えたフルスタックのエージェント ビデオ スタジオ。",
-    "url": "https://github.com/nexu-io/openmotion"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 4165,
-    "full_name": "alibaba/open-code-review",
-    "language": "Go",
-    "rank": 26,
-    "stars": 54818,
-    "summary_ja": "安全、高速、効率的で、アリババの規模で実証済みです。ハイブリッド アーキテクチャ コード レビュー ツール: 決定論的パイプライン + LLM エージェント、正確な行レベルのコメント、組み込みの多言語ルールセット (NPE、スレッド セーフティ、XSS、SQL インジェクション)、OpenAI および Anthropic との互換性。",
-    "url": "https://github.com/alibaba/open-code-review"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 4102,
-    "full_name": "Nutlope/hallmark",
-    "language": "CSS",
-    "rank": 27,
-    "stars": 58644,
-    "summary_ja": "Claude Code、Cursor、Codexの AI スロップ対策設計スキル。",
-    "url": "https://github.com/Nutlope/hallmark"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 4022,
-    "full_name": "milind-soni/OpenMausBot",
-    "language": "TypeScript",
-    "rank": 28,
-    "stars": 26234,
-    "summary_ja": "ボットが使用できる仮想マシンを備えたオープンソースの Grok Bot 代替ツール",
-    "url": "https://github.com/milind-soni/OpenMausBot"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 3958,
-    "full_name": "meta/astryx",
-    "language": "TypeScript",
-    "rank": 29,
-    "stars": 31379,
-    "summary_ja": "完全にカスタマイズ可能でエージェント対応のオープンソース設計システム",
-    "url": "https://github.com/meta/astryx"
-   },
-   {
-    "basis": "snapshot",
-    "delta": 3946,
-    "full_name": "tashfeenahmed/freellmapi",
-    "language": "TypeScript",
-    "rank": 30,
-    "stars": 55750,
-    "summary_ja": "月間 74 億トークン。 34 の無料 LLM プロバイダー。 635 の無料モデル エンドポイント。すべては 1 つの /v1 エンドポイントと、OpenAI 互換のカスタム エンドポイントの背後にあります。スマート ルーティング、自動フェイルオーバー、暗号化キー。個人的な実験のみ。",
-    "url": "https://github.com/tashfeenahmed/freellmapi"
-   }
-  ],
   "2026-11-22": [
    {
     "basis": "snapshot",
@@ -8475,11 +8173,312 @@
     "summary_ja": "🧠 64M の大きなモデルを 2 時間でゼロからトレーニングします。独自の 6,400 万 LLM を 2 時間でゼロからトレーニングします。",
     "url": "https://github.com/jingyaogong/minimind"
    }
+  ],
+  "2026-12-06": [
+   {
+    "basis": "snapshot",
+    "delta": 14571,
+    "full_name": "stablyai/orca",
+    "language": "TypeScript",
+    "rank": 1,
+    "stars": 158417,
+    "summary_ja": "Orca は、エージェント群 (Grok Bot、Claude Code など) と連携するための場所です。独自のサブスクリプションでコーディング エージェントを実行します。デスクトップ、モバイル、リモート ランタイムで利用可能です。",
+    "url": "https://github.com/stablyai/orca"
+   },
+   {
+    "basis": "new",
+    "delta": 9943,
+    "full_name": "wrong-nebula/forma",
+    "language": "Rust",
+    "rank": 2,
+    "stars": 9943,
+    "summary_ja": "AI エージェント用に構築されたヘッドレス Blender の 1.2 MB の純粋な Rust の書き直し — 3D B-rep モデリング エンジン、CLI、MCP サーバー",
+    "url": "https://github.com/wrong-nebula/forma"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 8255,
+    "full_name": "morluto/rea",
+    "language": "TypeScript",
+    "rank": 3,
+    "stars": 490582,
+    "summary_ja": "アプリの動作からネイティブ バイナリに至るまで、エージェントを使用してあらゆるものをリバース エンジニアリングします。",
+    "url": "https://github.com/morluto/rea"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 8179,
+    "full_name": "elementalsouls/Claude-BugHunter",
+    "language": "Python",
+    "rank": 4,
+    "stars": 35594,
+    "summary_ja": "バグハンティングおよび外部レッドチーム作業用のClaude Code スキル バンドル - 82 のスキル、15 のスラッシュ コマンド、24 のコア脆弱性クラスにわたって厳選された 681 の開示レポート パターン、およびエンタープライズ ID + インフラストラクチャ攻撃マトリックス。",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 8172,
+    "full_name": "BaaRai/ARTEX",
+    "language": "Go",
+    "rank": 5,
+    "stars": 32911,
+    "summary_ja": "ARTEX - AI 自律侵入テスト システム (英語翻訳、上流: Autumn-27/ARTEX、AGPL-3.0)",
+    "url": "https://github.com/BaaRai/ARTEX"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 7333,
+    "full_name": "pingdotgg/t3code",
+    "language": "TypeScript",
+    "rank": 6,
+    "stars": 90371,
+    "summary_ja": "あらゆるコンピューターや携帯電話からClaude Code、Codexなどを制御する最良の方法",
+    "url": "https://github.com/pingdotgg/t3code"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 5704,
+    "full_name": "mattpocock/skills",
+    "language": "Shell",
+    "rank": 7,
+    "stars": 340558,
+    "summary_ja": "本物のエンジニアのためのスキル。私の .agents ディレクトリから直接。",
+    "url": "https://github.com/mattpocock/skills"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 4991,
+    "full_name": "Ebony-Vinyl/dsh-our-free-model",
+    "language": "JavaScript",
+    "rank": 8,
+    "stars": 94840,
+    "summary_ja": "このプラグインを dsh にインストールするだけで、ログイン、登録、API キーの入力なしで、DeepSeek V4.1 Flash や Kim K3 などの最先端モデルを完全に無料かつ無制限に使用できます。このプラグインを dsh にインストールするだけです。ログイン、サインアップ、API キーは必要ありません。DeepSeek V4.1 Flash や Kim K3 など、フロンティア モデルがすぐそこにあります。完全に無料で、使用量の上限はありません。",
+    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 4967,
+    "full_name": "ccch1mneyyy/dsh-Go",
+    "language": "Dart",
+    "rank": 9,
+    "stars": 38962,
+    "summary_ja": "dsh-go — DeepSeek ハーネスはポケットに収まります。携帯電話上でネイティブに動作し、コンピュータをリモートで制御することもできます。",
+    "url": "https://github.com/ccch1mneyyy/dsh-Go"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 4903,
+    "full_name": "firecrawl/firecrawl",
+    "language": "TypeScript",
+    "rank": 10,
+    "stars": 217271,
+    "summary_ja": "エージェントをより賢くするためのナレッジ インフラストラクチャ。 1 つの API を通じて 550 以上のデータ プロバイダーを検索、収集します。",
+    "url": "https://github.com/firecrawl/firecrawl"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 4643,
+    "full_name": "affaan-m/ECC",
+    "language": "JavaScript",
+    "rank": 11,
+    "stars": 317179,
+    "summary_ja": "エージェントハーネスパフォーマンス最適化システム。Claude Code、Codex、OpenCode、Cursorなどのスキル、本能、記憶力、セキュリティ、研究優先の開発。",
+    "url": "https://github.com/affaan-m/ECC"
+   },
+   {
+    "basis": "trending",
+    "delta": 4625,
+    "full_name": "VoltAgent/awesome-design-md",
+    "language": "",
+    "rank": 12,
+    "stars": 134905,
+    "summary_ja": "人気ブランドのデザイン システムによる DESIGN.md ファイル分析のコレクション。 1 つをプロジェクトにドロップすると、コーディング エージェントが一致する UI を生成します。",
+    "url": "https://github.com/VoltAgent/awesome-design-md"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 4605,
+    "full_name": "cathrynlavery/diagram-design",
+    "language": "HTML",
+    "rank": 13,
+    "stars": 79585,
+    "summary_ja": "Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder、Pi の編集図デザイン。 45種類の図表。自己完結型の HTML + SVG。影はありません。マーメイドスロップはありません。",
+    "url": "https://github.com/cathrynlavery/diagram-design"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 4594,
+    "full_name": "DietrichGebert/ponytail",
+    "language": "JavaScript",
+    "rank": 14,
+    "stars": 205465,
+    "summary_ja": "AI エージェントに、その部屋で最も怠惰な上級開発者のように考えさせます。最良のコードは、一度も書いたことのないコードです。",
+    "url": "https://github.com/DietrichGebert/ponytail"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 4532,
+    "full_name": "janestreet/agent_skills",
+    "language": "",
+    "rank": 15,
+    "stars": 16734,
+    "summary_ja": "エージェントのスキル",
+    "url": "https://github.com/janestreet/agent_skills"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 4286,
+    "full_name": "XiaoYouChR/Ghost-Downloader-3",
+    "language": "Python",
+    "rank": 16,
+    "stars": 24846,
+    "summary_ja": "必要な唯一のダウンローダー。ダウンローダーの達人。",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 4199,
+    "full_name": "zhouxiaoka/autoclip",
+    "language": "Python",
+    "rank": 17,
+    "stars": 22374,
+    "summary_ja": "AutoClip｜1 つのリンク、1 回のクリックでクリップを生成します。ポッドキャスト、インタビュー、コースなどの長いビデオを自動的に短いビデオにカットし、字幕、カバー、出版コピーを生成するオープンソースの AI ビデオ編集デスクトップ ツールで、Douyin、Xiaohongshu、TikTok、Reels、YouTube ショートに適しています。オープンソースの AI ビデオ クリッピングとコンテンツの再利用。",
+    "url": "https://github.com/zhouxiaoka/autoclip"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 4187,
+    "full_name": "mvanhorn/last30days-skill",
+    "language": "Python",
+    "rank": 18,
+    "stars": 81091,
+    "summary_ja": "Reddit、X、YouTube、HN、Polymarket、Web にわたるあらゆるトピックを調査し、根拠のある要約を合成する AI エージェント スキル",
+    "url": "https://github.com/mvanhorn/last30days-skill"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 4170,
+    "full_name": "obra/superpowers",
+    "language": "Shell",
+    "rank": 19,
+    "stars": 333373,
+    "summary_ja": "効果的なエージェント スキル フレームワークとソフトウェア開発方法論。",
+    "url": "https://github.com/obra/superpowers"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 4138,
+    "full_name": "heygen-com/hyperframes",
+    "language": "TypeScript",
+    "rank": 20,
+    "stars": 96280,
+    "summary_ja": "HTMLを書きます。ビデオをレンダリングします。エージェント向けに構築されています。",
+    "url": "https://github.com/heygen-com/hyperframes"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 4114,
+    "full_name": "ersinkoc/phonebox",
+    "language": "JavaScript",
+    "rank": 21,
+    "stars": 12501,
+    "summary_ja": "古い Android スマートフォンを、Windows、Linux、macOS 用のカスタマイズ可能なデスク パネルとタッチ コントロール デッキに変えます。システム統計、AI コーディング、メディア、オートメーション用の 124 個のウィジェットと 30 個のテンプレート (13 か国語対応)。 USB またはペアリングされた Wi-Fi。クラウドは必要ありません。",
+    "url": "https://github.com/ersinkoc/phonebox"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 4008,
+    "full_name": "pbakaus/impeccable",
+    "language": "Rust",
+    "rank": 22,
+    "stars": 122571,
+    "summary_ja": "コーディング エージェントの設計ボキャブラリー。より洗練され、より大胆に舵を取り、批評と監査でレビューし、出荷前に AI のスロップを把握します。",
+    "url": "https://github.com/pbakaus/impeccable"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 3934,
+    "full_name": "storytold/craft-anything",
+    "language": "Rust",
+    "rank": 23,
+    "stars": 49196,
+    "summary_ja": "あらゆるソフトウェアの仕組みを理解し、自分で作り直すためのツール",
+    "url": "https://github.com/storytold/craft-anything"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 3882,
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "language": "Python",
+    "rank": 24,
+    "stars": 159471,
+    "summary_ja": "複数のプラットフォームにわたってプロフェッショナルな UI/UX を構築するためのデザイン インテリジェンスを提供する AI スキル。",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+   },
+   {
+    "basis": "new",
+    "delta": 3794,
+    "full_name": "mxhm11cr/WSM",
+    "language": "C++",
+    "rank": 25,
+    "stars": 3794,
+    "summary_ja": "バックグラウンド ランタイムと統合アプリ ウィンドウを使用して、Windows デスクトップ上で macOS アプリケーションを実行します。",
+    "url": "https://github.com/mxhm11cr/WSM"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 3700,
+    "full_name": "HKUDS/CLI-Anything",
+    "language": "Python",
+    "rank": 26,
+    "stars": 71298,
+    "summary_ja": "「CLI-Anything: すべてのソフトウェア エージェントをネイティブにする」 -- CLI-Hub: https://clianything.cc/",
+    "url": "https://github.com/HKUDS/CLI-Anything"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 3694,
+    "full_name": "debpalash/VoiceStudio",
+    "language": "Python",
+    "rank": 27,
+    "stars": 123575,
+    "summary_ja": "VoiceStudio は、オープンソースで完全にローカルな ElevenLabsの代替製品であり、646 言語で音声クローン、音声デザイン、ビデオ ダビング、ディクテーション、文字起こし、オーディオブックの作成を行うことができます。",
+    "url": "https://github.com/debpalash/VoiceStudio"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 3471,
+    "full_name": "lemomo-ai/lemo-opuscar",
+    "language": "JavaScript",
+    "rank": 28,
+    "stars": 25951,
+    "summary_ja": "Claude Code: 99 のコードで作成された映画スタイルのツールボックスは、すぐに使用でき、独自のものです。各スタイルは、スタイル プロンプトと、Claude Opus 5.5 によって完全にコードで作成されたデモ フィルムであり、ビデオ モデルはありません。レモモさんより。 · Claude Code: 99 のコードで作成されたフィルム スタイルのツールボックスは、すぐに使用でき、独自のものです。",
+    "url": "https://github.com/lemomo-ai/lemo-opuscar"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 3425,
+    "full_name": "heydamir/unslop",
+    "language": "JavaScript",
+    "rank": 29,
+    "stars": 26586,
+    "summary_ja": "バイブコード化された AI 風の UI をデザインされたインターフェイスに変える Claude スキル",
+    "url": "https://github.com/heydamir/unslop"
+   },
+   {
+    "basis": "snapshot",
+    "delta": 3421,
+    "full_name": "Alishahryar1/free-claude-code",
+    "language": "Python",
+    "rank": 30,
+    "stars": 77349,
+    "summary_ja": "Claude Code、Codex、Antigravity、VSCode、Pi、OpenCode (およびその他 6 つのハーネス) を、端末、アプリ、IDE、電話から無料 (13 億以上の無料トークン) で使用できます。さらに、OpenClaw (音声サポート + ToS フレンドリー) のようなネイティブ ブラウザ セッション (マルチハーネス + マルチモデル) を使用してブラウザからも使用できます。",
+    "url": "https://github.com/Alishahryar1/free-claude-code"
+   }
   ]
  },
  "series": {
   "4lwayz/portwatch-vi": [
-   null,
    null,
    null,
    null,
@@ -8492,10 +8491,10 @@
    7984,
    8146,
    8397,
-   8463
+   8463,
+   8570
   ],
   "AFK-surf/xnulinux": [
-   null,
    null,
    null,
    2431,
@@ -8508,10 +8507,10 @@
    4901,
    5010,
    5561,
-   5635
+   5635,
+   5725
   ],
   "Alishahryar1/free-claude-code": [
-   72265,
    72491,
    72704,
    72895,
@@ -8524,10 +8523,10 @@
    75246,
    null,
    null,
-   null
+   null,
+   77349
   ],
   "BaaRai/ARTEX": [
-   13839,
    15202,
    16320,
    18017,
@@ -8540,10 +8539,10 @@
    27552,
    29564,
    31760,
-   32320
+   32320,
+   32911
   ],
   "Belobug/VIctory-Belobug-AMD": [
-   null,
    null,
    null,
    null,
@@ -8556,10 +8555,10 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "CloakHQ/CloakBrowser": [
-   33002,
    33013,
    33030,
    33042,
@@ -8572,10 +8571,10 @@
    35098,
    35259,
    35403,
-   35433
+   35433,
+   35484
   ],
   "DeadInternetStudios/100x-engineer-skill": [
-   null,
    null,
    null,
    null,
@@ -8588,10 +8587,10 @@
    3053,
    3542,
    4130,
-   4287
+   4287,
+   4494
   ],
   "DietrichGebert/ponytail": [
-   195676,
    196392,
    196916,
    197623,
@@ -8604,10 +8603,10 @@
    202541,
    203496,
    204542,
-   204926
+   204926,
+   205465
   ],
   "EL4CTEO/fast-anything": [
-   null,
    null,
    1969,
    3259,
@@ -8620,10 +8619,10 @@
    5212,
    5477,
    6205,
-   6488
+   6488,
+   6671
   ],
   "Ebony-Vinyl/dsh-our-free-model": [
-   82176,
    83126,
    84018,
    85282,
@@ -8636,10 +8635,10 @@
    91832,
    92847,
    93988,
-   94266
+   94266,
+   94840
   ],
   "Edge0-AI/Edge0": [
-   12153,
    12190,
    12215,
    12268,
@@ -8652,26 +8651,10 @@
    10287,
    9756,
    10642,
-   10753
-  ],
-  "GoogleChrome/modern-web-guidance-src": [
-   9552,
-   9910,
-   10228,
-   10583,
-   10865,
-   11083,
-   11290,
-   11480,
-   11634,
-   11796,
-   12141,
-   12368,
-   12584,
-   12636
+   10753,
+   11061
   ],
   "HKUDS/CLI-Anything": [
-   61447,
    62095,
    62818,
    63912,
@@ -8684,10 +8667,10 @@
    69102,
    69820,
    70809,
-   71022
+   71022,
+   71298
   ],
   "Hut-hzf/ung220z-tool": [
-   2030,
    2218,
    2374,
    3676,
@@ -8700,10 +8683,10 @@
    6441,
    6590,
    7223,
-   7282
+   7282,
+   7388
   ],
   "Imbad0202/academic-research-skills": [
-   57897,
    57994,
    58119,
    58306,
@@ -8716,10 +8699,10 @@
    59208,
    59402,
    59605,
-   59661
+   59661,
+   59742
   ],
   "Infisical/infisical": [
-   30648,
    30665,
    30687,
    30715,
@@ -8732,12 +8715,13 @@
    30926,
    30953,
    31079,
-   31417
+   31417,
+   32017
   ],
   "ItsNotRexed/Leonida": [
-   null,
    5869,
    15497,
+   null,
    null,
    null,
    null,
@@ -8759,15 +8743,14 @@
    null,
    null,
    null,
-   null,
    1813,
    2575,
    3141,
    3630,
-   3777
+   3777,
+   4116
   ],
   "LadybirdBrowser/ladybird": [
-   67249,
    67266,
    67276,
    67966,
@@ -8780,10 +8763,26 @@
    null,
    null,
    null,
-   70458
+   70458,
+   70647
+  ],
+  "Lemxy/WinRust": [
+   null,
+   null,
+   null,
+   null,
+   1577,
+   1640,
+   1703,
+   1733,
+   1784,
+   1944,
+   2056,
+   2181,
+   2200,
+   2640
   ],
   "Leonxlnx/taste-skill": [
-   119376,
    119757,
    120152,
    120762,
@@ -8796,10 +8795,10 @@
    123871,
    124573,
    125402,
-   125645
+   125645,
+   126016
   ],
   "Marvisak/VIctory": [
-   null,
    null,
    null,
    4854,
@@ -8812,10 +8811,10 @@
    14648,
    null,
    null,
+   null,
    null
   ],
   "Minireel/HGhub": [
-   10460,
    11079,
    11539,
    11663,
@@ -8828,10 +8827,10 @@
    12527,
    12653,
    12926,
-   13154
+   13154,
+   13318
   ],
   "NVIDIA/auto-ontology": [
-   14067,
    14180,
    14380,
    14696,
@@ -8844,10 +8843,10 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "Niko1221/Strata": [
-   46321,
    46578,
    47040,
    47550,
@@ -8860,13 +8859,14 @@
    49672,
    50035,
    50611,
-   51106
+   51106,
+   52086
   ],
   "Nutlope/hallmark": [
-   58644,
    59083,
    59562,
    60184,
+   null,
    null,
    null,
    null,
@@ -8888,14 +8888,13 @@
    null,
    null,
    null,
-   null,
    2535,
    5321,
+   null,
    null,
    null
   ],
   "RMvdesi/obsidian-prism": [
-   null,
    null,
    null,
    null,
@@ -8908,10 +8907,10 @@
    3681,
    4012,
    4442,
-   4526
+   4526,
+   4642
   ],
   "Reukix/Reloc": [
-   null,
    null,
    null,
    null,
@@ -8924,10 +8923,10 @@
    4353,
    4610,
    4810,
-   4849
+   4849,
+   4920
   ],
   "RoutineMiku/apkstart": [
-   8731,
    9003,
    9245,
    9532,
@@ -8940,10 +8939,10 @@
    10777,
    11042,
    11292,
-   11353
+   11353,
+   11468
   ],
   "TauricResearch/TradingAgents": [
-   123304,
    123393,
    123514,
    123631,
@@ -8956,10 +8955,10 @@
    124267,
    124408,
    124709,
-   125182
+   125182,
+   125465
   ],
   "Tencent/LoopForge": [
-   5297,
    5523,
    5682,
    5900,
@@ -8972,10 +8971,10 @@
    6261,
    6151,
    6313,
-   6341
+   6341,
+   6380
   ],
   "Tracer-Cloud/opensre": [
-   13655,
    13997,
    14442,
    14897,
@@ -8988,7 +8987,8 @@
    17151,
    17519,
    18158,
-   18219
+   18219,
+   18250
   ],
   "VoltAgent/awesome-design-md": [
    null,
@@ -9001,13 +9001,12 @@
    null,
    null,
    null,
-   null,
    131072,
    132391,
-   133553
+   133553,
+   134905
   ],
   "WhiteBr1ck/agy-powertools": [
-   null,
    null,
    null,
    null,
@@ -9020,10 +9019,10 @@
    3518,
    3990,
    4546,
-   4660
+   4660,
+   4813
   ],
   "XiaoYouChR/Ghost-Downloader-3": [
-   13783,
    14471,
    15203,
    16550,
@@ -9036,10 +9035,10 @@
    22372,
    23338,
    24590,
-   24712
+   24712,
+   24846
   ],
   "XinaTian/MROffice": [
-   null,
    null,
    2176,
    3051,
@@ -9052,10 +9051,26 @@
    5426,
    4969,
    5033,
-   5047
+   5047,
+   5070
+  ],
+  "ZiChuanLan/freebie-radar": [
+   2141,
+   2299,
+   2486,
+   2611,
+   2779,
+   2927,
+   3055,
+   3174,
+   3266,
+   3380,
+   3457,
+   3559,
+   3584,
+   4299
   ],
   "affaan-m/ECC": [
-   307893,
    308393,
    309050,
    309688,
@@ -9068,10 +9083,10 @@
    313985,
    315107,
    316205,
-   316637
+   316637,
+   317179
   ],
   "alesha-pro/llm.asm": [
-   null,
    null,
    null,
    null,
@@ -9084,26 +9099,10 @@
    4393,
    4768,
    5671,
-   5858
-  ],
-  "alibaba/open-code-review": [
-   54818,
-   55119,
-   55431,
-   55799,
-   56106,
-   56408,
-   56677,
-   56928,
-   57094,
-   57274,
-   57608,
-   57867,
-   58166,
-   58268
+   5858,
+   6143
   ],
   "andrewyng/openworker": [
-   19491,
    19530,
    19543,
    19562,
@@ -9116,10 +9115,10 @@
    19749,
    19770,
    20165,
-   20463
+   20463,
+   20890
   ],
   "anefzaoui/misterdownloadmanager": [
-   14338,
    15589,
    16637,
    17422,
@@ -9132,10 +9131,10 @@
    20158,
    20657,
    21135,
-   21286
+   21286,
+   21649
   ],
   "anhao/ai-pose-gallery-zh": [
-   7572,
    7769,
    7856,
    7962,
@@ -9148,10 +9147,10 @@
    9831,
    9953,
    10144,
-   10170
+   10170,
+   10211
   ],
   "anomalyco/opencode": [
-   228262,
    228437,
    228626,
    228843,
@@ -9164,10 +9163,10 @@
    230372,
    230620,
    230973,
-   231078
+   231078,
+   231260
   ],
   "anthropics/skills": [
-   198096,
    198501,
    199032,
    199569,
@@ -9180,10 +9179,10 @@
    202989,
    203567,
    204212,
-   204432
+   204432,
+   204802
   ],
   "baidu/Unlimited-OCR": [
-   31366,
    31441,
    32162,
    32572,
@@ -9196,12 +9195,13 @@
    32997,
    33039,
    33100,
-   33117
+   33117,
+   33194
   ],
   "bookwjitchieni1986/blender-ai-mcp-addon": [
-   1804,
    2455,
    2749,
+   null,
    null,
    null,
    null,
@@ -9215,7 +9215,6 @@
    null
   ],
   "boykopovar/AnyPS5": [
-   58859,
    59671,
    60292,
    61074,
@@ -9228,10 +9227,10 @@
    63471,
    63609,
    63724,
-   63739
+   63739,
+   63765
   ],
   "cathrynlavery/diagram-design": [
-   69326,
    69819,
    70338,
    71145,
@@ -9244,10 +9243,10 @@
    76661,
    77699,
    78927,
-   79218
+   79218,
+   79585
   ],
   "ccch1mneyyy/dsh-Go": [
-   29054,
    29618,
    30219,
    30925,
@@ -9260,10 +9259,10 @@
    35752,
    36871,
    37947,
-   38279
+   38279,
+   38962
   ],
   "cloudflare/security-audit-skill": [
-   76335,
    76711,
    77122,
    77620,
@@ -9276,10 +9275,10 @@
    80855,
    81540,
    82197,
-   82351
+   82351,
+   82568
   ],
   "cursor/plugins": [
-   17871,
    18116,
    18470,
    18889,
@@ -9292,10 +9291,10 @@
    20718,
    21015,
    21504,
-   21683
+   21683,
+   21919
   ],
   "debpalash/VoiceStudio": [
-   115469,
    115985,
    116550,
    117302,
@@ -9308,10 +9307,10 @@
    121166,
    121752,
    122490,
-   122970
+   122970,
+   123575
   ],
   "deepseek-ai/deepseek-harness": [
-   284728,
    285104,
    285590,
    286208,
@@ -9324,7 +9323,8 @@
    289503,
    290098,
    290823,
-   291007
+   291007,
+   291302
   ],
   "dmtrKovalenko/fframes": [
    null,
@@ -9339,11 +9339,10 @@
    null,
    null,
    null,
-   null,
-   5238
+   5238,
+   5776
   ],
   "dream-num/univer": [
-   30960,
    31105,
    31282,
    31542,
@@ -9356,10 +9355,10 @@
    32281,
    32393,
    32530,
-   32538
+   32538,
+   32548
   ],
   "earendil-works/pi": [
-   123086,
    123200,
    123361,
    123566,
@@ -9372,10 +9371,10 @@
    125009,
    125261,
    125576,
-   125639
+   125639,
+   125778
   ],
   "elementalsouls/Claude-BugHunter": [
-   14413,
    16108,
    17909,
    20094,
@@ -9388,10 +9387,10 @@
    30802,
    32794,
    34980,
-   35346
+   35346,
+   35594
   ],
   "elripalda/RecompLauncher": [
-   1801,
    1913,
    2055,
    2200,
@@ -9404,10 +9403,10 @@
    3974,
    4313,
    4612,
-   4740
+   4740,
+   4912
   ],
   "erkamyaman/rust-anything": [
-   6719,
    7448,
    8030,
    8834,
@@ -9420,10 +9419,10 @@
    12309,
    12996,
    13629,
-   14063
+   14063,
+   14422
   ],
   "ersinkoc/phonebox": [
-   4262,
    4660,
    5071,
    5541,
@@ -9436,10 +9435,10 @@
    9667,
    10534,
    11671,
-   12038
+   12038,
+   12501
   ],
   "ethanplusai/sellbird": [
-   6831,
    6894,
    6983,
    7119,
@@ -9452,10 +9451,10 @@
    7703,
    7847,
    null,
-   8372
+   8372,
+   8564
   ],
   "firecrawl/firecrawl": [
-   205355,
    206235,
    207081,
    208101,
@@ -9468,10 +9467,10 @@
    214065,
    215093,
    216615,
-   216899
+   216899,
+   217271
   ],
   "fxceless/victory-fork": [
-   null,
    null,
    null,
    null,
@@ -9484,10 +9483,10 @@
    3393,
    null,
    null,
+   null,
    null
   ],
   "gamedev-skills/awesome-gamedev-agent-skills": [
-   9696,
    9998,
    10369,
    10627,
@@ -9500,10 +9499,10 @@
    12565,
    12877,
    13165,
-   13351
+   13351,
+   13541
   ],
   "gary23w/f-ck_data_brokers": [
-   null,
    null,
    null,
    null,
@@ -9516,10 +9515,10 @@
    3415,
    3968,
    4457,
-   4576
+   4576,
+   4700
   ],
   "github/spec-kit": [
-   150836,
    150943,
    151042,
    151190,
@@ -9532,10 +9531,10 @@
    153227,
    153460,
    153753,
-   153828
+   153828,
+   153997
   ],
   "google-gemini/gemini-api-cli": [
-   518,
    519,
    596,
    1359,
@@ -9548,10 +9547,10 @@
    null,
    null,
    null,
-   4898
+   4898,
+   4930
   ],
   "google-labs-code/stitch-skills": [
-   11075,
    11457,
    11942,
    12387,
@@ -9564,10 +9563,10 @@
    15044,
    15584,
    16346,
-   16504
+   16504,
+   16743
   ],
   "google-research/paper-orchestra": [
-   5461,
    5735,
    5970,
    6185,
@@ -9580,10 +9579,10 @@
    7034,
    7144,
    7249,
-   7279
+   7279,
+   7324
   ],
   "havenicec/google-qr-sms-helper": [
-   null,
    1937,
    3182,
    4555,
@@ -9596,10 +9595,10 @@
    8295,
    8919,
    9856,
-   10022
+   10022,
+   10232
   ],
   "heydamir/unslop": [
-   19288,
    19788,
    20311,
    20933,
@@ -9612,10 +9611,10 @@
    24522,
    25139,
    25969,
-   26227
+   26227,
+   26586
   ],
   "heygen-com/hyperframes": [
-   87495,
    87867,
    88308,
    89078,
@@ -9628,10 +9627,10 @@
    93692,
    94606,
    95628,
-   95897
+   95897,
+   96280
   ],
   "hieunc229/mailflare": [
-   7376,
    7418,
    7461,
    7523,
@@ -9644,7 +9643,8 @@
    8192,
    8404,
    8641,
-   8693
+   8693,
+   8734
   ],
   "isaac-btw/AmericasLauncher": [
    null,
@@ -9658,12 +9658,11 @@
    null,
    null,
    null,
-   null,
    1384,
-   1727
+   1727,
+   2005
   ],
   "ivall/xcl": [
-   null,
    null,
    null,
    4302,
@@ -9676,10 +9675,10 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "janestreet/agent_skills": [
-   10436,
    10558,
    10678,
    11439,
@@ -9692,10 +9691,10 @@
    13066,
    14027,
    15457,
-   16094
+   16094,
+   16734
   ],
   "jingyaogong/minimind": [
-   67725,
    68165,
    68713,
    69650,
@@ -9708,10 +9707,10 @@
    74034,
    74724,
    75517,
-   75593
+   75593,
+   75676
   ],
   "jub0t/Concat": [
-   19232,
    19436,
    19640,
    19853,
@@ -9724,10 +9723,10 @@
    23782,
    24114,
    24514,
-   24678
+   24678,
+   24899
   ],
   "kajisho5/ffmpeg-skill": [
-   8897,
    9299,
    9756,
    10328,
@@ -9740,10 +9739,10 @@
    13210,
    13631,
    14143,
-   14300
+   14300,
+   14531
   ],
   "krisgfx9/Wireless-Device-Battery-Monitor": [
-   5351,
    5824,
    null,
    null,
@@ -9756,10 +9755,10 @@
    null,
    null,
    6207,
-   6250
+   6250,
+   6316
   ],
   "l0ng-ai/openidea": [
-   9721,
    9780,
    9858,
    10011,
@@ -9772,10 +9771,10 @@
    11068,
    11731,
    12604,
-   12716
+   12716,
+   12931
   ],
   "lemomo-ai/lemo-opuscar": [
-   19145,
    19523,
    19935,
    20384,
@@ -9788,10 +9787,10 @@
    23434,
    24102,
    25204,
-   25525
+   25525,
+   25951
   ],
   "libracoder/kiri": [
-   11704,
    12062,
    12363,
    12718,
@@ -9804,10 +9803,26 @@
    14935,
    15455,
    15932,
-   16018
+   16018,
+   16236
+  ],
+  "margbug01/MyDouyin": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   1290,
+   1503,
+   1963
   ],
   "mattpocock/skills": [
-   329019,
    329800,
    330543,
    331561,
@@ -9820,10 +9835,10 @@
    336699,
    337719,
    338895,
-   339628
+   339628,
+   340558
   ],
   "mdiri-ai/SoduWork": [
-   6033,
    6452,
    6821,
    7177,
@@ -9836,23 +9851,8 @@
    9353,
    9562,
    9923,
-   9965
-  ],
-  "meta/astryx": [
-   31379,
-   31818,
-   32250,
-   32641,
-   32912,
-   33169,
-   33387,
-   33551,
-   33711,
-   33894,
-   34210,
-   34426,
-   34840,
-   34929
+   9965,
+   10107
   ],
   "microsoft/FreeHand": [
    null,
@@ -9866,12 +9866,11 @@
    null,
    null,
    null,
-   null,
    1436,
-   1752
+   1752,
+   2579
   ],
   "microsoft/markitdown": [
-   197266,
    197560,
    197900,
    198114,
@@ -9884,26 +9883,10 @@
    199221,
    199458,
    199737,
-   199817
-  ],
-  "milind-soni/OpenMausBot": [
-   26234,
-   26523,
-   26863,
-   27254,
-   27590,
-   27886,
-   28212,
-   28593,
-   28843,
-   29112,
-   29567,
-   29991,
-   30451,
-   30641
+   199817,
+   199945
   ],
   "mjmirza/app-store-compliance": [
-   2797,
    3414,
    4026,
    5138,
@@ -9916,10 +9899,10 @@
    9968,
    10491,
    11101,
-   11151
+   11151,
+   11255
   ],
   "morluto/rea": [
-   471602,
    472842,
    474174,
    475897,
@@ -9932,10 +9915,10 @@
    485382,
    487020,
    489010,
-   489679
+   489679,
+   490582
   ],
   "msitarzewski/agency-agents": [
-   169572,
    169676,
    169826,
    169968,
@@ -9948,10 +9931,10 @@
    172418,
    null,
    173050,
-   173145
+   173145,
+   173268
   ],
   "multica-ai/multica": [
-   56951,
    57055,
    57250,
    57597,
@@ -9964,10 +9947,10 @@
    58626,
    58830,
    59143,
-   59190
+   59190,
+   59249
   ],
   "mvanhorn/last30days-skill": [
-   71488,
    72019,
    72771,
    73588,
@@ -9980,7 +9963,8 @@
    78551,
    79403,
    80485,
-   80730
+   80730,
+   81091
   ],
   "mxhm11cr/WSM": [
    null,
@@ -9994,12 +9978,11 @@
    null,
    null,
    null,
-   null,
    2675,
-   3253
+   3253,
+   3794
   ],
   "n8n-io/nod": [
-   null,
    null,
    null,
    null,
@@ -10012,10 +9995,10 @@
    5792,
    6168,
    6671,
-   6788
+   6788,
+   6920
   ],
   "nextlevelbuilder/ui-ux-pro-max-skill": [
-   152190,
    152523,
    152877,
    153395,
@@ -10028,10 +10011,10 @@
    156648,
    157447,
    158514,
-   158811
+   158811,
+   159471
   ],
   "nexu-io/opengame": [
-   null,
    null,
    null,
    null,
@@ -10044,10 +10027,10 @@
    4341,
    4873,
    5365,
-   5483
+   5483,
+   5649
   ],
   "nexu-io/openmotion": [
-   14037,
    14730,
    15363,
    15793,
@@ -10060,7 +10043,8 @@
    18004,
    18319,
    18665,
-   18764
+   18764,
+   18891
   ],
   "nvdriver/nvdriver": [
    null,
@@ -10074,12 +10058,11 @@
    null,
    null,
    null,
-   null,
    6475,
-   6681
+   6681,
+   7083
   ],
   "obra/superpowers": [
-   322895,
    323749,
    324201,
    325261,
@@ -10092,10 +10075,10 @@
    331192,
    331203,
    332557,
-   332878
+   332878,
+   333373
   ],
   "openvinotoolkit/openvino": [
-   11806,
    11938,
    12096,
    12322,
@@ -10108,10 +10091,10 @@
    13384,
    13566,
    13792,
-   13797
+   13797,
+   13806
   ],
   "p-e-w/heretic": [
-   42370,
    42496,
    42646,
    42862,
@@ -10124,10 +10107,10 @@
    44410,
    45014,
    45376,
-   45522
+   45522,
+   45732
   ],
   "pbakaus/impeccable": [
-   114101,
    114562,
    115052,
    115755,
@@ -10140,10 +10123,10 @@
    119915,
    120810,
    121807,
-   122098
+   122098,
+   122571
   ],
   "pingdotgg/t3code": [
-   67983,
    69602,
    71803,
    75445,
@@ -10156,10 +10139,10 @@
    85572,
    87109,
    88979,
-   89552
+   89552,
+   90371
   ],
   "pithings/unkernel": [
-   null,
    null,
    null,
    null,
@@ -10172,10 +10155,10 @@
    5147,
    5755,
    6203,
-   6341
+   6341,
+   6520
   ],
   "rtk-ai/rtk": [
-   87311,
    87424,
    87515,
    87629,
@@ -10188,10 +10171,10 @@
    88384,
    88544,
    88753,
-   88824
+   88824,
+   88899
   ],
   "rustdesk/rustdesk": [
-   130520,
    130651,
    130811,
    131080,
@@ -10204,10 +10187,10 @@
    132398,
    132766,
    133148,
-   133249
+   133249,
+   133406
   ],
   "sherlock-project/sherlock": [
-   115082,
    115497,
    115889,
    116429,
@@ -10220,10 +10203,10 @@
    119845,
    120343,
    120925,
-   121110
+   121110,
+   121355
   ],
   "shinyobjectz/raea": [
-   2824,
    3238,
    4310,
    4748,
@@ -10236,10 +10219,10 @@
    5568,
    5621,
    5688,
-   5711
+   5711,
+   5783
   ],
   "simplexai-labs/linger": [
-   2949,
    3413,
    3870,
    4230,
@@ -10252,10 +10235,10 @@
    5662,
    5844,
    6061,
-   6117
+   6117,
+   6206
   ],
   "stablyai/orca": [
-   131120,
    132024,
    133087,
    134773,
@@ -10268,10 +10251,10 @@
    148382,
    151247,
    155468,
-   156645
+   156645,
+   158417
   ],
   "storytold/craft-anything": [
-   39571,
    40377,
    41273,
    42273,
@@ -10284,10 +10267,10 @@
    46637,
    47364,
    48344,
-   48699
+   48699,
+   49196
   ],
   "tashfeenahmed/freellmapi": [
-   55750,
    56198,
    56756,
    57419,
@@ -10300,10 +10283,26 @@
    60857,
    null,
    null,
+   null,
    null
   ],
+  "thesysdev/openui": [
+   15396,
+   15438,
+   15467,
+   15486,
+   15508,
+   15528,
+   15555,
+   null,
+   null,
+   null,
+   null,
+   null,
+   17286,
+   18301
+  ],
   "toeverything/AFFiNE": [
-   75846,
    76322,
    76854,
    77509,
@@ -10316,10 +10315,10 @@
    81040,
    81620,
    82315,
-   82410
+   82410,
+   82483
   ],
   "togg53192-cmd/jailbreaks": [
-   18733,
    19033,
    19372,
    20183,
@@ -10332,10 +10331,10 @@
    24133,
    24483,
    24967,
-   25110
+   25110,
+   25476
   ],
   "trustno1-coder/VIctory-NVIDIA": [
-   null,
    null,
    null,
    null,
@@ -10348,10 +10347,10 @@
    11157,
    null,
    null,
+   null,
    null
   ],
   "tt-a1i/archify": [
-   98366,
    98590,
    98813,
    99202,
@@ -10364,10 +10363,26 @@
    101976,
    102439,
    103186,
-   103396
+   103396,
+   103780
+  ],
+  "tyr0nsur/Darner": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   1280,
+   1805
   ],
   "vxcontrol/pentagi": [
-   34696,
    34752,
    34819,
    34896,
@@ -10380,7 +10395,8 @@
    35375,
    35531,
    35672,
-   35703
+   35703,
+   35743
   ],
   "wrong-nebula/forma": [
    null,
@@ -10394,12 +10410,11 @@
    null,
    null,
    null,
-   null,
    6441,
-   7901
+   7901,
+   9943
   ],
   "xcl-dev/xcl": [
-   null,
    null,
    null,
    null,
@@ -10412,10 +10427,10 @@
    8947,
    9019,
    null,
+   null,
    null
   ],
   "xerj-org/xerj": [
-   19096,
    19250,
    19427,
    20270,
@@ -10428,10 +10443,10 @@
    23084,
    23352,
    23657,
-   22782
+   22782,
+   24722
   ],
   "zhouxiaoka/autoclip": [
-   12249,
    12877,
    13496,
    14653,
@@ -10444,7 +10459,8 @@
    19859,
    20828,
    21912,
-   22120
+   22120,
+   22374
   ]
  }
 }
