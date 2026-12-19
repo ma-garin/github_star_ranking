@@ -1,4 +1,5 @@
 {
+ "0x4m4/hexstrike-ai": "HexStrike AI MCP エージェントは、AI エージェント (Claude、GPT、Copilot など) が自動侵入テスト、脆弱性発見、バグ報奨金の自動化、セキュリティ調査のための 150 以上のサイバーセキュリティ ツールを自律的に実行できるようにする高度な MCP サーバーです。 LLM と現実世界の攻撃的なセキュリティ機能をシームレスに橋渡しします。",
  "4lwayz/portwatch-vi": "GTA VI はまだ PC 上で動作しますか?コミュニティの再コンパイルとエミュレーションの取り組みを示すライブ トラッカー。毎日更新されます。",
  "51bodila/all-uncensored-ai": "コンピューターまたは携帯電話上に独自の無修正 AI をインストールできます。 1 つのコマンドでデバイスをチェックし、最もランクの高いモデルを選択し、それを Ollama にインストールして調整します。無料、オフライン、プライベート。",
  "51bodila/quant-trading-math": "クオンツ取引ボットの背後にある数学: あらゆる取引システム向けに 10 レベル、50 の公式、148 のテスト済み Python 関数。インタビューの質問が含まれています。",
@@ -143,6 +144,7 @@
  "github/spec-kit": "仕様駆動開発（SDD）を始めるためのツールキット",
  "gitroomhq/postiz-app": "エージェント型のSNS投稿予約ツール。複数SNSへの投稿を一括で管理・自動化する",
  "google-gemini/gemini-api-cli": "Gemini API の (実験的な) CLI",
+ "google-gemini/gemini-skills": "Gemini API、SDK、モデル/エージェントの対話に関するスキル",
  "google-labs-code/stitch-skills": "Stitch MCP サーバーと連携するように設計されたエージェント スキルのライブラリ。各スキルは、Antigravity、Gemini CLI、Claude Code、Cursor などのコーディング エージェントとの互換性を保つために、エージェント スキルのオープン スタンダードに従っています。",
  "google-research/paper-orchestra": "PaperOrchestra は、AI 研究論文執筆を自動化するためのマルチエージェント フレームワークです。",
  "google/anneal": "Lean 4 での Rust プログラムの正式検証",
@@ -178,6 +180,7 @@
  "lightpanda-io/browser": "Lightpanda: AI と自動化のために設計されたヘッドレス ブラウザ",
  "longbridge/gpui-kit": "GPUI を使用して素晴らしいクロスプラットフォーム デスクトップ アプリケーションを構築するための Rust GUI コンポーネント。",
  "lukasz-madon/awesome-remote-job": "素晴らしいリモートの仕事とリソースの厳選されたリスト。 https://github.com/vinta/awesome-python からインスピレーションを得た",
+ "lymvista/DeskDive": "Linux、Windows、macOS 向けの OpenAI Skydive に代わるオープンソースの最大 17 MB Rust。 6 ミリ秒未満のキャプチャ、DeepSeek / Gemini Live / Ollama / 任意のモデル + 標準出力 MCP。",
  "magnitudedev/magnitude": "モデルを GPU、RAM、SSD 全体に分散させ、日常の Mac や PC で実行できるオープンソースの推論エンジン。 Apple Silicon、NVIDIA、AMD、Intel、または単なる CPU で動作します。",
  "makecindy/cindy": "それは終わったと考えてください。すぐに使えるオープンソースの AI エージェント · 思い立ったら、すぐに実行できます。オープンソースの、すぐに使える AI エージェント。",
  "margbug01/MyDouyin": "オープンソース ネイティブ Douyin デスクトップ クライアント & Honguo Short Drama PC 版 (macOS / Windows)｜Go + MyGo 非 Electron、無料の Android エミュレータ、重力場をサポート、ディスクに書き込むことなくネイティブ ハード復号化、ストリーミング復号化および弾幕コメントをサポート · ネイティブ Douyin & Honguo Short Drama デスクトップ クライアント",
