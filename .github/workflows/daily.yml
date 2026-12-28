@@ -1,8 +1,9 @@
 name: daily-star-ranking
 
 on:
-  schedule:
-    - cron: "47 21 * * *"   # 毎朝 06:47 JST
+  # 定期実行は停止中（2026-12-29）。再開するには下の2行のコメントを外す
+  # schedule:
+  #   - cron: "47 21 * * *"   # 毎朝 06:47 JST
   workflow_dispatch:
   push:
     branches: [main]
